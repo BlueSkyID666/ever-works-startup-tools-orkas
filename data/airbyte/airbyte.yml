@@ -1,0 +1,10 @@
+name: "Airbyte"
+description: "Open-source data integration platform for moving data between systems."
+source_url: "https://airbyte.com/"
+category: "Analytics & Metrics"
+tags:
+  - "open-source"
+  - "freemium"
+icon_url: "https://icons.duckduckgo.com/ip3/airbyte.com.ico"
+markdown: "## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://airbyte.com/>\n- Repository: <https://github.com/airbytehq/airbyte>\n"
+updated_at: "2026-12-07 17:26"

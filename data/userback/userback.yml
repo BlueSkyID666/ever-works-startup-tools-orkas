@@ -1,0 +1,9 @@
+name: "Userback"
+description: "Widget that lets users send annotated screenshots and feedback from inside a site."
+source_url: "https://userback.io/"
+category: "Idea Validation & Research"
+tags:
+  - "freemium"
+icon_url: "https://icons.duckduckgo.com/ip3/userback.io.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://userback.io/>\n"
+updated_at: "2026-12-07 17:26"

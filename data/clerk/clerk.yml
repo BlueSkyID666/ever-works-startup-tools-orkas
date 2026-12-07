@@ -1,0 +1,9 @@
+name: "Clerk"
+description: "User authentication and management service with prebuilt sign-in components."
+source_url: "https://clerk.com/"
+category: "Building & Prototyping"
+tags:
+  - "freemium"
+icon_url: "https://icons.duckduckgo.com/ip3/clerk.com.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://clerk.com/>\n"
+updated_at: "2026-12-07 17:26"

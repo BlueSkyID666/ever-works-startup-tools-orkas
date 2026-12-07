@@ -1,0 +1,10 @@
+name: "Coolify"
+description: "Open-source tool for deploying apps and databases to your own servers."
+source_url: "https://coolify.io/"
+category: "Building & Prototyping"
+tags:
+  - "open-source"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/coolify.io.ico"
+markdown: "## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://coolify.io/>\n- Repository: <https://github.com/coollabsio/coolify>\n"
+updated_at: "2026-12-07 17:26"

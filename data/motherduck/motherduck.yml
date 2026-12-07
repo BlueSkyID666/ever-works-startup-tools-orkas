@@ -1,0 +1,9 @@
+name: "MotherDuck"
+description: "Cloud service built on DuckDB for sharing and querying data."
+source_url: "https://motherduck.com/"
+category: "Analytics & Metrics"
+tags:
+  - "freemium"
+icon_url: "https://icons.duckduckgo.com/ip3/motherduck.com.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://motherduck.com/>\n"
+updated_at: "2026-12-07 17:26"

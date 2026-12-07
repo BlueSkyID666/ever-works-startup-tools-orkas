@@ -1,0 +1,9 @@
+name: "Indeed"
+description: "Job search site where employers post openings and review applicants."
+source_url: "https://www.indeed.com/"
+category: "Hiring & HR"
+tags:
+  - "freemium"
+icon_url: "https://icons.duckduckgo.com/ip3/www.indeed.com.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://www.indeed.com/>\n"
+updated_at: "2026-12-07 17:26"

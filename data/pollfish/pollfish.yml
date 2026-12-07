@@ -1,0 +1,9 @@
+name: "Pollfish"
+description: "Survey platform that delivers questionnaires to a paid panel of respondents for market research."
+source_url: "https://www.pollfish.com/"
+category: "Idea Validation & Research"
+tags:
+  - "paid"
+icon_url: "https://icons.duckduckgo.com/ip3/www.pollfish.com.ico"
+markdown: "## Pricing\n\nPaid.\n\n## Links\n\n- Website: <https://www.pollfish.com/>\n"
+updated_at: "2026-12-07 17:26"

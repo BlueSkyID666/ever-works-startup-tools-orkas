@@ -1,0 +1,9 @@
+name: "CodeSandbox"
+description: "Cloud development environments for prototyping and sharing web projects."
+source_url: "https://codesandbox.io/"
+category: "Building & Prototyping"
+tags:
+  - "freemium"
+icon_url: "https://icons.duckduckgo.com/ip3/codesandbox.io.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://codesandbox.io/>\n"
+updated_at: "2026-12-07 17:26"

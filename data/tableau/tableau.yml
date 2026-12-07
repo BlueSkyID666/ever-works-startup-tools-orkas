@@ -1,0 +1,9 @@
+name: "Tableau"
+description: "Data visualization and business intelligence software."
+source_url: "https://www.tableau.com/"
+category: "Analytics & Metrics"
+tags:
+  - "paid"
+icon_url: "https://icons.duckduckgo.com/ip3/www.tableau.com.ico"
+markdown: "## Pricing\n\nFree Trial.\n\n## Links\n\n- Website: <https://www.tableau.com/>\n"
+updated_at: "2026-12-07 17:26"

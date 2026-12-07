@@ -1,0 +1,10 @@
+name: "Invoice Ninja"
+description: "Open-source invoicing and payments platform."
+source_url: "https://invoiceninja.com/"
+category: "Banking & Finance"
+tags:
+  - "open-source"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/invoiceninja.com.ico"
+markdown: "## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://invoiceninja.com/>\n- Repository: <https://github.com/invoiceninja/invoiceninja>\n"
+updated_at: "2026-12-07 17:26"

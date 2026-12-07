@@ -1,0 +1,9 @@
+name: "Expensify"
+description: "Expense reporting and receipt scanning app."
+source_url: "https://www.expensify.com/"
+category: "Banking & Finance"
+tags:
+  - "freemium"
+icon_url: "https://icons.duckduckgo.com/ip3/www.expensify.com.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://www.expensify.com/>\n"
+updated_at: "2026-12-07 17:26"

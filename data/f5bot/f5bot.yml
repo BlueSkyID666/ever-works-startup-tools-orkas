@@ -1,0 +1,9 @@
+name: "F5Bot"
+description: "Free service that emails you when chosen keywords appear on Reddit and Hacker News."
+source_url: "https://f5bot.com/"
+category: "Idea Validation & Research"
+tags:
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/f5bot.com.ico"
+markdown: "## Pricing\n\nFree.\n\n## Links\n\n- Website: <https://f5bot.com/>\n"
+updated_at: "2026-12-07 17:26"

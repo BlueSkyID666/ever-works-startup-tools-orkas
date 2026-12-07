@@ -1,0 +1,9 @@
+name: "TinyLaunch"
+description: "Launch site for small products where makers post their projects and gather votes."
+source_url: "https://www.tinylaunch.com/"
+category: "Launch Platforms"
+tags:
+  - "launch-platform"
+icon_url: "https://icons.duckduckgo.com/ip3/www.tinylaunch.com.ico"
+markdown: "## Links\n\n- Website: <https://www.tinylaunch.com/>\n"
+updated_at: "2026-12-07 17:26"

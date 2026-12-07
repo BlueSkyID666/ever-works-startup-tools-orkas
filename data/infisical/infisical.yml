@@ -1,0 +1,10 @@
+name: "Infisical"
+description: "Open-source secrets management platform."
+source_url: "https://infisical.com/"
+category: "Building & Prototyping"
+tags:
+  - "open-source"
+  - "freemium"
+icon_url: "https://icons.duckduckgo.com/ip3/infisical.com.ico"
+markdown: "## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://infisical.com/>\n- Repository: <https://github.com/Infisical/infisical>\n"
+updated_at: "2026-12-07 17:26"

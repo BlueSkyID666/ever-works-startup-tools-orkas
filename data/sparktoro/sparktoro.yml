@@ -1,0 +1,9 @@
+name: "SparkToro"
+description: "Audience research tool that shows which sites, podcasts and social accounts a target group follows."
+source_url: "https://sparktoro.com/"
+category: "Idea Validation & Research"
+tags:
+  - "freemium"
+icon_url: "https://icons.duckduckgo.com/ip3/sparktoro.com.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://sparktoro.com/>\n"
+updated_at: "2026-12-07 17:26"

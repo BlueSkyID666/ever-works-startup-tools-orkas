@@ -1,0 +1,10 @@
+name: "SuiteCRM"
+description: "Open-source CRM written in PHP."
+source_url: "https://suitecrm.com/"
+category: "Sales & CRM"
+tags:
+  - "open-source"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/suitecrm.com.ico"
+markdown: "## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://suitecrm.com/>\n- Repository: <https://github.com/salesagility/SuiteCRM>\n"
+updated_at: "2026-12-07 17:26"

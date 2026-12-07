@@ -1,0 +1,10 @@
+name: "Plausible"
+description: "Privacy-focused web analytics that is open source and available as a hosted service."
+source_url: "https://plausible.io/"
+category: "Analytics & Metrics"
+tags:
+  - "open-source"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/plausible.io.ico"
+markdown: "## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://plausible.io/>\n- Repository: <https://github.com/plausible/analytics>\n"
+updated_at: "2026-12-07 17:26"

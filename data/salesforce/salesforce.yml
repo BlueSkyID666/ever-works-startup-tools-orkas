@@ -1,0 +1,9 @@
+name: "Salesforce"
+description: "Large CRM platform with sales, service and marketing products."
+source_url: "https://www.salesforce.com/"
+category: "Sales & CRM"
+tags:
+  - "enterprise"
+icon_url: "https://icons.duckduckgo.com/ip3/www.salesforce.com.ico"
+markdown: "## Pricing\n\nFree Trial.\n\n## Links\n\n- Website: <https://www.salesforce.com/>\n"
+updated_at: "2026-12-07 17:26"

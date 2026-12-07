@@ -1,0 +1,9 @@
+name: "Convex"
+description: "Reactive back-end platform with a database and server functions written in TypeScript."
+source_url: "https://www.convex.dev/"
+category: "Building & Prototyping"
+tags:
+  - "freemium"
+icon_url: "https://icons.duckduckgo.com/ip3/www.convex.dev.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://www.convex.dev/>\n"
+updated_at: "2026-12-07 17:26"

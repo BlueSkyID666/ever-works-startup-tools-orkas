@@ -1,0 +1,9 @@
+name: "Estonia e-Residency"
+description: "Government program giving non-residents a digital ID so they can run an Estonian company online."
+source_url: "https://www.e-resident.gov.ee/"
+category: "Legal & Incorporation"
+tags:
+  - "paid"
+icon_url: "https://icons.duckduckgo.com/ip3/www.e-resident.gov.ee.ico"
+markdown: "## Pricing\n\nPaid.\n\n## Links\n\n- Website: <https://www.e-resident.gov.ee/>\n"
+updated_at: "2026-12-07 17:26"

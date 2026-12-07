@@ -1,0 +1,9 @@
+name: "PitchWall"
+description: "Showcase for new products where makers pitch what they built and gather feedback."
+source_url: "https://pitchwall.co/"
+category: "Launch Platforms"
+tags:
+  - "launch-platform"
+icon_url: "https://icons.duckduckgo.com/ip3/pitchwall.co.ico"
+markdown: "## Links\n\n- Website: <https://pitchwall.co/>\n"
+updated_at: "2026-12-07 17:26"

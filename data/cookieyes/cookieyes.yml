@@ -1,0 +1,9 @@
+name: "CookieYes"
+description: "Cookie consent tool with a free plan for small sites."
+source_url: "https://www.cookieyes.com/"
+category: "Legal & Incorporation"
+tags:
+  - "freemium"
+icon_url: "https://icons.duckduckgo.com/ip3/www.cookieyes.com.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://www.cookieyes.com/>\n"
+updated_at: "2026-12-07 17:26"

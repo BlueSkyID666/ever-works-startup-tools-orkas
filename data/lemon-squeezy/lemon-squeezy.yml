@@ -1,0 +1,9 @@
+name: "Lemon Squeezy"
+description: "Merchant of record for digital products and subscriptions that handles sales tax."
+source_url: "https://www.lemonsqueezy.com/"
+category: "Banking & Finance"
+tags:
+  - "paid"
+icon_url: "https://icons.duckduckgo.com/ip3/www.lemonsqueezy.com.ico"
+markdown: "## Pricing\n\nPaid.\n\n## Links\n\n- Website: <https://www.lemonsqueezy.com/>\n"
+updated_at: "2026-12-07 17:26"

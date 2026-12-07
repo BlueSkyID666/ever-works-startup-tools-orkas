@@ -1,0 +1,9 @@
+name: "iubenda"
+description: "Privacy and cookie policy generator with consent management."
+source_url: "https://www.iubenda.com/"
+category: "Legal & Incorporation"
+tags:
+  - "freemium"
+icon_url: "https://icons.duckduckgo.com/ip3/www.iubenda.com.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://www.iubenda.com/>\n"
+updated_at: "2026-12-07 17:26"

@@ -1,0 +1,9 @@
+name: "Auth0"
+description: "Identity platform for adding login, single sign-on and user management to apps."
+source_url: "https://auth0.com/"
+category: "Building & Prototyping"
+tags:
+  - "freemium"
+icon_url: "https://icons.duckduckgo.com/ip3/auth0.com.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://auth0.com/>\n"
+updated_at: "2026-12-07 17:26"

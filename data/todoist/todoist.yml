@@ -1,0 +1,9 @@
+name: "Todoist"
+description: "Task manager for personal and team to-do lists."
+source_url: "https://www.todoist.com/"
+category: "Operations & Productivity"
+tags:
+  - "freemium"
+icon_url: "https://icons.duckduckgo.com/ip3/www.todoist.com.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://www.todoist.com/>\n"
+updated_at: "2026-12-07 17:26"

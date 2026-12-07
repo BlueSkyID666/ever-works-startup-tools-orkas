@@ -1,0 +1,10 @@
+name: "dbt"
+description: "Tool for transforming data in a warehouse with SQL and version control."
+source_url: "https://www.getdbt.com/"
+category: "Analytics & Metrics"
+tags:
+  - "open-source"
+  - "freemium"
+icon_url: "https://icons.duckduckgo.com/ip3/www.getdbt.com.ico"
+markdown: "## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://www.getdbt.com/>\n- Repository: <https://github.com/dbt-labs/dbt-core>\n"
+updated_at: "2026-12-07 17:26"

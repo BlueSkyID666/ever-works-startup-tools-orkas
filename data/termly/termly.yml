@@ -1,0 +1,9 @@
+name: "Termly"
+description: "Generator for privacy policies, terms and cookie banners with a free plan."
+source_url: "https://termly.io/"
+category: "Legal & Incorporation"
+tags:
+  - "freemium"
+icon_url: "https://icons.duckduckgo.com/ip3/termly.io.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://termly.io/>\n"
+updated_at: "2026-12-07 17:26"

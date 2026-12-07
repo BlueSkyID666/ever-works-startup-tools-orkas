@@ -1,0 +1,9 @@
+name: "Twilio"
+description: "Communication APIs for SMS, voice, email and video."
+source_url: "https://www.twilio.com/"
+category: "Building & Prototyping"
+tags:
+  - "paid"
+icon_url: "https://icons.duckduckgo.com/ip3/www.twilio.com.ico"
+markdown: "## Pricing\n\nPaid.\n\n## Links\n\n- Website: <https://www.twilio.com/>\n"
+updated_at: "2026-12-07 17:26"

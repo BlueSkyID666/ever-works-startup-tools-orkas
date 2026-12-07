@@ -1,0 +1,9 @@
+name: "Ramp"
+description: "Corporate cards and spend management with a free plan."
+source_url: "https://ramp.com/"
+category: "Banking & Finance"
+tags:
+  - "freemium"
+icon_url: "https://icons.duckduckgo.com/ip3/ramp.com.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://ramp.com/>\n"
+updated_at: "2026-12-07 17:26"

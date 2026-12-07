@@ -1,0 +1,9 @@
+name: "Hacker News (Show HN)"
+description: "Section of Hacker News where makers post projects they built so that readers can try them and comment."
+source_url: "https://news.ycombinator.com/showhn.html"
+category: "Launch Platforms"
+tags:
+  - "launch-platform"
+icon_url: "https://icons.duckduckgo.com/ip3/news.ycombinator.com.ico"
+markdown: "## Pricing\n\nFree.\n\n## Links\n\n- Website: <https://news.ycombinator.com/showhn.html>\n"
+updated_at: "2026-12-07 17:26"

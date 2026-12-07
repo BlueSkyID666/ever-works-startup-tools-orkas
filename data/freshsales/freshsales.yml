@@ -1,0 +1,9 @@
+name: "Freshsales"
+description: "Sales CRM from Freshworks with a free plan."
+source_url: "https://www.freshworks.com/crm/sales/"
+category: "Sales & CRM"
+tags:
+  - "freemium"
+icon_url: "https://icons.duckduckgo.com/ip3/www.freshworks.com.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://www.freshworks.com/crm/sales/>\n"
+updated_at: "2026-12-07 17:26"

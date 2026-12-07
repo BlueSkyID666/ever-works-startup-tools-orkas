@@ -1,0 +1,9 @@
+name: "Screaming Frog"
+description: "Desktop crawler that audits a website's links, titles and technical SEO issues; free for up to 500 URLs."
+source_url: "https://www.screamingfrog.co.uk/seo-spider/"
+category: "Growth & Marketing"
+tags:
+  - "freemium"
+icon_url: "https://icons.duckduckgo.com/ip3/www.screamingfrog.co.uk.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://www.screamingfrog.co.uk/seo-spider/>\n"
+updated_at: "2026-12-07 17:26"

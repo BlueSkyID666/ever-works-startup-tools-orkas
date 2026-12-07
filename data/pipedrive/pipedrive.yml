@@ -1,0 +1,9 @@
+name: "Pipedrive"
+description: "Sales CRM built around a visual deal pipeline."
+source_url: "https://www.pipedrive.com/"
+category: "Sales & CRM"
+tags:
+  - "paid"
+icon_url: "https://icons.duckduckgo.com/ip3/www.pipedrive.com.ico"
+markdown: "## Pricing\n\nFree Trial.\n\n## Links\n\n- Website: <https://www.pipedrive.com/>\n"
+updated_at: "2026-12-07 17:26"

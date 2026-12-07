@@ -1,0 +1,9 @@
+name: "Crozdesk"
+description: "Software discovery site where vendors list products for buyers."
+source_url: "https://crozdesk.com/"
+category: "Launch Platforms"
+tags:
+  - "launch-platform"
+icon_url: "https://icons.duckduckgo.com/ip3/crozdesk.com.ico"
+markdown: "## Links\n\n- Website: <https://crozdesk.com/>\n"
+updated_at: "2026-12-07 17:26"

@@ -1,0 +1,10 @@
+name: "Documenso"
+description: "Open-source e-signature platform."
+source_url: "https://documenso.com/"
+category: "Legal & Incorporation"
+tags:
+  - "open-source"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/documenso.com.ico"
+markdown: "## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://documenso.com/>\n- Repository: <https://github.com/documenso/documenso>\n"
+updated_at: "2026-12-07 17:26"

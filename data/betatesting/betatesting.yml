@@ -1,0 +1,9 @@
+name: "BetaTesting"
+description: "Service that recruits testers for apps and hardware before launch."
+source_url: "https://betatesting.com/"
+category: "Launch Platforms"
+tags:
+  - "launch-platform"
+icon_url: "https://icons.duckduckgo.com/ip3/betatesting.com.ico"
+markdown: "## Links\n\n- Website: <https://betatesting.com/>\n"
+updated_at: "2026-12-07 17:26"

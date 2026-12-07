@@ -1,0 +1,9 @@
+name: "UptimeRobot"
+description: "Website uptime monitoring with a free plan."
+source_url: "https://uptimerobot.com/"
+category: "Analytics & Metrics"
+tags:
+  - "freemium"
+icon_url: "https://icons.duckduckgo.com/ip3/uptimerobot.com.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://uptimerobot.com/>\n"
+updated_at: "2026-12-07 17:26"

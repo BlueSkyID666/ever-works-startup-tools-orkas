@@ -1,0 +1,9 @@
+name: "BILL"
+description: "Accounts payable and receivable automation."
+source_url: "https://www.bill.com/"
+category: "Banking & Finance"
+tags:
+  - "paid"
+icon_url: "https://icons.duckduckgo.com/ip3/www.bill.com.ico"
+markdown: "## Pricing\n\nFree Trial.\n\n## Links\n\n- Website: <https://www.bill.com/>\n"
+updated_at: "2026-12-07 17:26"

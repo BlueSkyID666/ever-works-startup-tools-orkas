@@ -1,0 +1,9 @@
+name: "Starter Story"
+description: "Searchable database of researched small businesses with source-checked figures, plus founder interviews and a way to submit a story."
+source_url: "https://www.starterstory.com/"
+category: "Launch Platforms"
+tags:
+  - "launch-platform"
+icon_url: "https://icons.duckduckgo.com/ip3/www.starterstory.com.ico"
+markdown: "## Links\n\n- Website: <https://www.starterstory.com/>\n"
+updated_at: "2026-12-07 17:26"

@@ -1,0 +1,10 @@
+name: "Cube"
+description: "Semantic layer and API for building data products on a warehouse."
+source_url: "https://cube.dev/"
+category: "Analytics & Metrics"
+tags:
+  - "open-source"
+  - "freemium"
+icon_url: "https://icons.duckduckgo.com/ip3/cube.dev.ico"
+markdown: "## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://cube.dev/>\n- Repository: <https://github.com/cube-js/cube>\n"
+updated_at: "2026-12-07 17:26"

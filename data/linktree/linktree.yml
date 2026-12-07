@@ -1,0 +1,9 @@
+name: "Linktree"
+description: "Link-in-bio page builder that collects links to a profile in one place."
+source_url: "https://linktr.ee/"
+category: "Growth & Marketing"
+tags:
+  - "freemium"
+icon_url: "https://icons.duckduckgo.com/ip3/linktr.ee.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://linktr.ee/>\n"
+updated_at: "2026-12-07 17:26"

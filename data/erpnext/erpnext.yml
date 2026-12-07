@@ -1,0 +1,10 @@
+name: "ERPNext"
+description: "Open-source ERP covering accounting, inventory and HR."
+source_url: "https://frappe.io/erpnext"
+category: "Operations & Productivity"
+tags:
+  - "open-source"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/frappe.io.ico"
+markdown: "## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://frappe.io/erpnext>\n- Repository: <https://github.com/frappe/erpnext>\n"
+updated_at: "2026-12-07 17:26"

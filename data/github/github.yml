@@ -1,0 +1,9 @@
+name: "GitHub"
+description: "Code hosting platform with pull requests, issues and automation, free for public and private repositories."
+source_url: "https://github.com/"
+category: "Building & Prototyping"
+tags:
+  - "freemium"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://github.com/>\n"
+updated_at: "2026-12-07 17:26"

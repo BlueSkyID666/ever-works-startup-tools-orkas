@@ -1,0 +1,10 @@
+name: "Akaunting"
+description: "Open-source online accounting software."
+source_url: "https://akaunting.com/"
+category: "Banking & Finance"
+tags:
+  - "open-source"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/akaunting.com.ico"
+markdown: "## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://akaunting.com/>\n- Repository: <https://github.com/akaunting/akaunting>\n"
+updated_at: "2026-12-07 17:26"

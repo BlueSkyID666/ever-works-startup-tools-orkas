@@ -1,0 +1,10 @@
+name: "Listmonk"
+description: "Free, open-source server application you host yourself to send newsletters, manage mailing lists and deliver transactional email."
+source_url: "https://listmonk.app/"
+category: "Growth & Marketing"
+tags:
+  - "open-source"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/listmonk.app.ico"
+markdown: "## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://listmonk.app/>\n- Repository: <https://github.com/knadh/listmonk>\n"
+updated_at: "2026-12-07 17:26"

@@ -1,0 +1,9 @@
+name: "Zendesk"
+description: "Customer support ticketing and service platform."
+source_url: "https://www.zendesk.com/"
+category: "Customer Support"
+tags:
+  - "paid"
+icon_url: "https://icons.duckduckgo.com/ip3/www.zendesk.com.ico"
+markdown: "## Pricing\n\nFree Trial.\n\n## Links\n\n- Website: <https://www.zendesk.com/>\n"
+updated_at: "2026-12-07 17:26"

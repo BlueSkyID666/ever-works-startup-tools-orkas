@@ -1,0 +1,9 @@
+name: "Microsoft Clarity"
+description: "Free heatmap and session replay tool with no traffic limits stated on its site."
+source_url: "https://clarity.microsoft.com/"
+category: "Idea Validation & Research"
+tags:
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/clarity.microsoft.com.ico"
+markdown: "## Pricing\n\nFree.\n\n## Links\n\n- Website: <https://clarity.microsoft.com/>\n"
+updated_at: "2026-12-07 17:26"

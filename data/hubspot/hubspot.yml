@@ -1,0 +1,9 @@
+name: "HubSpot"
+description: "CRM platform with free tools for contacts, deals and email, plus paid marketing and sales suites."
+source_url: "https://www.hubspot.com/"
+category: "Sales & CRM"
+tags:
+  - "freemium"
+icon_url: "https://icons.duckduckgo.com/ip3/www.hubspot.com.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://www.hubspot.com/>\n"
+updated_at: "2026-12-07 17:26"

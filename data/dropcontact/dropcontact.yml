@@ -1,0 +1,9 @@
+name: "Dropcontact"
+description: "Enriches and verifies business contacts with GDPR-focused processing."
+source_url: "https://www.dropcontact.com/"
+category: "Sales & CRM"
+tags:
+  - "paid"
+icon_url: "https://icons.duckduckgo.com/ip3/www.dropcontact.com.ico"
+markdown: "## Pricing\n\nFree Trial.\n\n## Links\n\n- Website: <https://www.dropcontact.com/>\n"
+updated_at: "2026-12-07 17:26"

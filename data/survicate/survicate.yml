@@ -1,0 +1,9 @@
+name: "Survicate"
+description: "Survey tool for websites, products and email with a free plan."
+source_url: "https://survicate.com/"
+category: "Idea Validation & Research"
+tags:
+  - "freemium"
+icon_url: "https://icons.duckduckgo.com/ip3/survicate.com.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://survicate.com/>\n"
+updated_at: "2026-12-07 17:26"

@@ -1,0 +1,9 @@
+name: "Kickstarter"
+description: "Crowdfunding site where creators launch a project and collect pledges from backers."
+source_url: "https://www.kickstarter.com/"
+category: "Launch Platforms"
+tags:
+  - "launch-platform"
+icon_url: "https://icons.duckduckgo.com/ip3/www.kickstarter.com.ico"
+markdown: "## Links\n\n- Website: <https://www.kickstarter.com/>\n"
+updated_at: "2026-12-07 17:26"

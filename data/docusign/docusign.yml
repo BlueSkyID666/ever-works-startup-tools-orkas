@@ -1,0 +1,9 @@
+name: "DocuSign"
+description: "E-signature and agreement management platform."
+source_url: "https://www.docusign.com/"
+category: "Legal & Incorporation"
+tags:
+  - "paid"
+icon_url: "https://icons.duckduckgo.com/ip3/www.docusign.com.ico"
+markdown: "## Pricing\n\nFree Trial.\n\n## Links\n\n- Website: <https://www.docusign.com/>\n"
+updated_at: "2026-12-07 17:26"

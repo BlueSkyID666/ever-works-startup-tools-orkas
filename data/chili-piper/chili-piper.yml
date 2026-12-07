@@ -1,0 +1,9 @@
+name: "Chili Piper"
+description: "Agents that recognize website visitors, reply to their questions, send them to the correct sales rep, book meetings and follow up."
+source_url: "https://www.chilipiper.com/"
+category: "Sales & CRM"
+tags:
+  - "enterprise"
+icon_url: "https://icons.duckduckgo.com/ip3/www.chilipiper.com.ico"
+markdown: "## Pricing\n\nContact Sales.\n\n## Links\n\n- Website: <https://www.chilipiper.com/>\n"
+updated_at: "2026-12-07 17:26"

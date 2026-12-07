@@ -1,0 +1,9 @@
+name: "Gusto"
+description: "Payroll, benefits and HR software for small US businesses."
+source_url: "https://gusto.com/"
+category: "Hiring & HR"
+tags:
+  - "paid"
+icon_url: "https://icons.duckduckgo.com/ip3/gusto.com.ico"
+markdown: "## Pricing\n\nPaid.\n\n## Links\n\n- Website: <https://gusto.com/>\n"
+updated_at: "2026-12-07 17:26"

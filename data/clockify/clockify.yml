@@ -1,0 +1,9 @@
+name: "Clockify"
+description: "Free time tracker with paid reporting add-ons."
+source_url: "https://clockify.me/"
+category: "Operations & Productivity"
+tags:
+  - "freemium"
+icon_url: "https://icons.duckduckgo.com/ip3/clockify.me.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://clockify.me/>\n"
+updated_at: "2026-12-07 17:26"

@@ -1,0 +1,10 @@
+name: "Typesense"
+description: "Open-source search engine with typo tolerance, also offered as a cloud service."
+source_url: "https://typesense.org/"
+category: "Building & Prototyping"
+tags:
+  - "open-source"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/typesense.org.ico"
+markdown: "## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://typesense.org/>\n- Repository: <https://github.com/typesense/typesense>\n"
+updated_at: "2026-12-07 17:26"

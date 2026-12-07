@@ -1,0 +1,9 @@
+name: "Linear"
+description: "Issue tracker and project planning tool for software teams."
+source_url: "https://linear.app/"
+category: "Operations & Productivity"
+tags:
+  - "freemium"
+icon_url: "https://icons.duckduckgo.com/ip3/linear.app.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://linear.app/>\n"
+updated_at: "2026-12-07 17:26"

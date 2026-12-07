@@ -1,0 +1,9 @@
+name: "Zoom"
+description: "Video meeting software with a free plan for short meetings."
+source_url: "https://www.zoom.com/"
+category: "Operations & Productivity"
+tags:
+  - "freemium"
+icon_url: "https://icons.duckduckgo.com/ip3/www.zoom.com.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://www.zoom.com/>\n"
+updated_at: "2026-12-07 17:26"

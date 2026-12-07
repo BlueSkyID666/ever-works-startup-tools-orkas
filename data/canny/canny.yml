@@ -1,0 +1,9 @@
+name: "Canny"
+description: "Feedback board where users submit and vote on feature requests, with a roadmap and changelog."
+source_url: "https://canny.io/"
+category: "Idea Validation & Research"
+tags:
+  - "freemium"
+icon_url: "https://icons.duckduckgo.com/ip3/canny.io.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://canny.io/>\n"
+updated_at: "2026-12-07 17:26"

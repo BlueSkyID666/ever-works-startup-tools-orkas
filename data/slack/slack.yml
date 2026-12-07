@@ -1,0 +1,9 @@
+name: "Slack"
+description: "Team messaging platform with channels, threads and integrations, and a free plan."
+source_url: "https://slack.com/"
+category: "Operations & Productivity"
+tags:
+  - "freemium"
+icon_url: "https://icons.duckduckgo.com/ip3/slack.com.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://slack.com/>\n"
+updated_at: "2026-12-07 17:26"

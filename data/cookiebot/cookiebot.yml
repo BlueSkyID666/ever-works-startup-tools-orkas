@@ -1,0 +1,9 @@
+name: "Cookiebot"
+description: "Cookie consent banner and scanner for websites."
+source_url: "https://www.cookiebot.com/"
+category: "Legal & Incorporation"
+tags:
+  - "freemium"
+icon_url: "https://icons.duckduckgo.com/ip3/www.cookiebot.com.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://www.cookiebot.com/>\n"
+updated_at: "2026-12-07 17:26"

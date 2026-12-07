@@ -1,0 +1,9 @@
+name: "Storybook"
+description: "Workshop for building and documenting user interface components in isolation."
+source_url: "https://storybook.js.org/"
+category: "Building & Prototyping"
+tags:
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/storybook.js.org.ico"
+markdown: "## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://storybook.js.org/>\n- Repository: <https://github.com/storybookjs/storybook>\n"
+updated_at: "2026-12-07 17:26"

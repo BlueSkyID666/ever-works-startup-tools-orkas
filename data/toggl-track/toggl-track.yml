@@ -1,0 +1,9 @@
+name: "Toggl Track"
+description: "Time tracking tool with a free plan for small teams."
+source_url: "https://toggl.com/track/"
+category: "Operations & Productivity"
+tags:
+  - "freemium"
+icon_url: "https://icons.duckduckgo.com/ip3/toggl.com.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://toggl.com/track/>\n"
+updated_at: "2026-12-07 17:26"

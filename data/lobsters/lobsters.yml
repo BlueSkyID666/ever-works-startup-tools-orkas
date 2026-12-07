@@ -1,0 +1,9 @@
+name: "Lobsters"
+description: "Invite-only link aggregation community of programmers where members can share their projects."
+source_url: "https://lobste.rs/"
+category: "Launch Platforms"
+tags:
+  - "launch-platform"
+icon_url: "https://icons.duckduckgo.com/ip3/lobste.rs.ico"
+markdown: "## Links\n\n- Website: <https://lobste.rs/>\n"
+updated_at: "2026-12-07 17:26"

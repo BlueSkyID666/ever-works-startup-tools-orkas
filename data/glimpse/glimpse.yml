@@ -1,0 +1,9 @@
+name: "Glimpse"
+description: "Adds trend charts and growth estimates for search terms on top of Google Trends data."
+source_url: "https://meetglimpse.com/"
+category: "Idea Validation & Research"
+tags:
+  - "freemium"
+icon_url: "https://icons.duckduckgo.com/ip3/meetglimpse.com.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://meetglimpse.com/>\n"
+updated_at: "2026-12-07 17:26"

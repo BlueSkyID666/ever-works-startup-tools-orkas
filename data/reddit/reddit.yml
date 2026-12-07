@@ -1,0 +1,9 @@
+name: "Reddit"
+description: "Forum site whose communities such as r/SideProject and r/startups let founders post and discuss new products."
+source_url: "https://www.reddit.com/"
+category: "Launch Platforms"
+tags:
+  - "launch-platform"
+icon_url: "https://icons.duckduckgo.com/ip3/www.reddit.com.ico"
+markdown: "## Links\n\n- Website: <https://www.reddit.com/>\n"
+updated_at: "2026-12-07 17:26"

@@ -1,0 +1,16 @@
+- id: ai-powered
+  name: "AI-Powered"
+- id: enterprise
+  name: "Enterprise"
+- id: free-plan
+  name: "Free Plan"
+- id: freemium
+  name: "Freemium"
+- id: launch-platform
+  name: "Launch Platform"
+- id: open-source
+  name: "Open Source"
+- id: paid
+  name: "Paid"
+- id: self-hosted
+  name: "Self-Hosted"

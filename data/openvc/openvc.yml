@@ -1,0 +1,9 @@
+name: "OpenVC"
+description: "Searchable database of investors with filters by stage, sector and location."
+source_url: "https://www.openvc.app/"
+category: "Fundraising Tools"
+tags:
+  - "freemium"
+icon_url: "https://icons.duckduckgo.com/ip3/www.openvc.app.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://www.openvc.app/>\n"
+updated_at: "2026-12-07 17:26"

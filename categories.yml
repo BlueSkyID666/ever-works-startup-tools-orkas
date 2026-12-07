@@ -1,0 +1,24 @@
+- id: idea-validation-and-research
+  name: "Idea Validation & Research"
+- id: building-and-prototyping
+  name: "Building & Prototyping"
+- id: launch-platforms
+  name: "Launch Platforms"
+- id: growth-and-marketing
+  name: "Growth & Marketing"
+- id: sales-and-crm
+  name: "Sales & CRM"
+- id: fundraising-tools
+  name: "Fundraising Tools"
+- id: legal-and-incorporation
+  name: "Legal & Incorporation"
+- id: banking-and-finance
+  name: "Banking & Finance"
+- id: hiring-and-hr
+  name: "Hiring & HR"
+- id: operations-and-productivity
+  name: "Operations & Productivity"
+- id: analytics-and-metrics
+  name: "Analytics & Metrics"
+- id: customer-support
+  name: "Customer Support"

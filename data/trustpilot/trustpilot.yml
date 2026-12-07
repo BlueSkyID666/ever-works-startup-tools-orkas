@@ -1,0 +1,9 @@
+name: "Trustpilot"
+description: "Review platform where businesses gather and display customer reviews."
+source_url: "https://www.trustpilot.com/"
+category: "Growth & Marketing"
+tags:
+  - "freemium"
+icon_url: "https://icons.duckduckgo.com/ip3/www.trustpilot.com.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://www.trustpilot.com/>\n"
+updated_at: "2026-12-07 17:26"

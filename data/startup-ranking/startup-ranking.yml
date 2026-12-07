@@ -1,0 +1,9 @@
+name: "Startup Ranking"
+description: "Ranking of startups by traffic and social data, where founders add their company profile."
+source_url: "https://www.startupranking.com/"
+category: "Launch Platforms"
+tags:
+  - "launch-platform"
+icon_url: "https://icons.duckduckgo.com/ip3/www.startupranking.com.ico"
+markdown: "## Links\n\n- Website: <https://www.startupranking.com/>\n"
+updated_at: "2026-12-07 17:26"

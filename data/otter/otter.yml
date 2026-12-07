@@ -1,0 +1,10 @@
+name: "Otter"
+description: "Meeting transcription and note-taking tool."
+source_url: "https://otter.ai/"
+category: "Sales & CRM"
+tags:
+  - "freemium"
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/otter.ai.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://otter.ai/>\n"
+updated_at: "2026-12-07 17:26"

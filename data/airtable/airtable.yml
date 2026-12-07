@@ -1,0 +1,9 @@
+name: "Airtable"
+description: "Spreadsheet-style database with views, forms and automations used as a back end for small apps."
+source_url: "https://www.airtable.com/"
+category: "Building & Prototyping"
+tags:
+  - "freemium"
+icon_url: "https://icons.duckduckgo.com/ip3/www.airtable.com.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://www.airtable.com/>\n"
+updated_at: "2026-12-07 17:26"

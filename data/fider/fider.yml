@@ -1,0 +1,10 @@
+name: "Fider"
+description: "Open-source feedback portal where customers suggest and vote on product ideas."
+source_url: "https://fider.io/"
+category: "Idea Validation & Research"
+tags:
+  - "open-source"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/fider.io.ico"
+markdown: "## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://fider.io/>\n- Repository: <https://github.com/getfider/fider>\n"
+updated_at: "2026-12-07 17:26"

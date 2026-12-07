@@ -1,0 +1,9 @@
+name: "Paddle"
+description: "Merchant of record that handles payments, tax and invoicing for software sales."
+source_url: "https://www.paddle.com/"
+category: "Banking & Finance"
+tags:
+  - "paid"
+icon_url: "https://icons.duckduckgo.com/ip3/www.paddle.com.ico"
+markdown: "## Pricing\n\nPaid.\n\n## Links\n\n- Website: <https://www.paddle.com/>\n"
+updated_at: "2026-12-07 17:26"

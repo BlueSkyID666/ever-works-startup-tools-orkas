@@ -1,0 +1,10 @@
+name: "ToolJet"
+description: "Open-source low-code platform for internal tools and business apps."
+source_url: "https://tooljet.com/"
+category: "Building & Prototyping"
+tags:
+  - "open-source"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/tooljet.com.ico"
+markdown: "## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://tooljet.com/>\n- Repository: <https://github.com/ToolJet/ToolJet>\n"
+updated_at: "2026-12-07 17:26"

@@ -1,0 +1,9 @@
+name: "Buttondown"
+description: "Newsletter tool with Markdown support and an API."
+source_url: "https://buttondown.com/"
+category: "Growth & Marketing"
+tags:
+  - "freemium"
+icon_url: "https://icons.duckduckgo.com/ip3/buttondown.com.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://buttondown.com/>\n"
+updated_at: "2026-12-07 17:26"

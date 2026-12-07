@@ -1,0 +1,9 @@
+name: "Upstash"
+description: "Serverless Redis, Kafka and queue services billed per request, with a free tier."
+source_url: "https://upstash.com/"
+category: "Building & Prototyping"
+tags:
+  - "freemium"
+icon_url: "https://icons.duckduckgo.com/ip3/upstash.com.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://upstash.com/>\n"
+updated_at: "2026-12-07 17:26"

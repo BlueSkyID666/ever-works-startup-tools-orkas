@@ -1,0 +1,9 @@
+name: "Arc"
+description: "Marketplace for hiring remote software developers."
+source_url: "https://arc.dev/"
+category: "Hiring & HR"
+tags:
+  - "paid"
+icon_url: "https://icons.duckduckgo.com/ip3/arc.dev.ico"
+markdown: "## Pricing\n\nPaid.\n\n## Links\n\n- Website: <https://arc.dev/>\n"
+updated_at: "2026-12-07 17:26"

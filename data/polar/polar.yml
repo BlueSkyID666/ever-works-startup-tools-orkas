@@ -1,0 +1,10 @@
+name: "Polar"
+description: "Merchant of record platform for developers selling software, with an open-source code base."
+source_url: "https://polar.sh/"
+category: "Banking & Finance"
+tags:
+  - "open-source"
+  - "paid"
+icon_url: "https://icons.duckduckgo.com/ip3/polar.sh.ico"
+markdown: "## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://polar.sh/>\n- Repository: <https://github.com/polarsource/polar>\n"
+updated_at: "2026-12-07 17:26"

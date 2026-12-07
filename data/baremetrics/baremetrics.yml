@@ -1,0 +1,9 @@
+name: "Baremetrics"
+description: "Subscription metrics dashboard that reads data from Stripe and other billing tools."
+source_url: "https://baremetrics.com/"
+category: "Analytics & Metrics"
+tags:
+  - "paid"
+icon_url: "https://icons.duckduckgo.com/ip3/baremetrics.com.ico"
+markdown: "## Pricing\n\nFree Trial.\n\n## Links\n\n- Website: <https://baremetrics.com/>\n"
+updated_at: "2026-12-07 17:26"

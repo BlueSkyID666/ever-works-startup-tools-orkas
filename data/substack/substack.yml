@@ -1,0 +1,9 @@
+name: "Substack"
+description: "Publishing platform for newsletters with optional paid subscriptions."
+source_url: "https://substack.com/"
+category: "Growth & Marketing"
+tags:
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/substack.com.ico"
+markdown: "## Pricing\n\nFree.\n\n## Links\n\n- Website: <https://substack.com/>\n"
+updated_at: "2026-12-07 17:26"

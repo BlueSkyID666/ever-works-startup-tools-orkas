@@ -1,0 +1,9 @@
+name: "Startups Gallery"
+description: "Curated gallery of startups and their design, with submissions open to founders."
+source_url: "https://startups.gallery/"
+category: "Launch Platforms"
+tags:
+  - "launch-platform"
+icon_url: "https://icons.duckduckgo.com/ip3/startups.gallery.ico"
+markdown: "## Links\n\n- Website: <https://startups.gallery/>\n"
+updated_at: "2026-12-07 17:26"

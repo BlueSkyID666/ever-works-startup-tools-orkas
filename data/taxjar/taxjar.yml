@@ -1,0 +1,9 @@
+name: "TaxJar"
+description: "Sales tax calculation and filing software, part of Stripe."
+source_url: "https://www.taxjar.com/"
+category: "Banking & Finance"
+tags:
+  - "paid"
+icon_url: "https://icons.duckduckgo.com/ip3/www.taxjar.com.ico"
+markdown: "## Pricing\n\nFree Trial.\n\n## Links\n\n- Website: <https://www.taxjar.com/>\n"
+updated_at: "2026-12-07 17:26"

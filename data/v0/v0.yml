@@ -1,0 +1,10 @@
+name: "v0"
+description: "Generates user interface code from prompts, from Vercel."
+source_url: "https://v0.app/"
+category: "Building & Prototyping"
+tags:
+  - "freemium"
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/v0.app.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://v0.app/>\n"
+updated_at: "2026-12-07 17:26"

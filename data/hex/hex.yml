@@ -1,0 +1,9 @@
+name: "Hex"
+description: "Collaborative notebook for analysis with SQL, Python and apps."
+source_url: "https://hex.tech/"
+category: "Analytics & Metrics"
+tags:
+  - "freemium"
+icon_url: "https://icons.duckduckgo.com/ip3/hex.tech.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://hex.tech/>\n"
+updated_at: "2026-12-07 17:26"

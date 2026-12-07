@@ -1,0 +1,9 @@
+name: "Statista"
+description: "Statistics portal with market and consumer data on many industries, with some free charts."
+source_url: "https://www.statista.com/"
+category: "Idea Validation & Research"
+tags:
+  - "freemium"
+icon_url: "https://icons.duckduckgo.com/ip3/www.statista.com.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://www.statista.com/>\n"
+updated_at: "2026-12-07 17:26"

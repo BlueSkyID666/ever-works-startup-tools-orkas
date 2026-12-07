@@ -1,0 +1,9 @@
+name: "BuzzSumo"
+description: "Content research tool that shows what articles get shared and who shares them."
+source_url: "https://buzzsumo.com/"
+category: "Growth & Marketing"
+tags:
+  - "paid"
+icon_url: "https://icons.duckduckgo.com/ip3/buzzsumo.com.ico"
+markdown: "## Pricing\n\nFree Trial.\n\n## Links\n\n- Website: <https://buzzsumo.com/>\n"
+updated_at: "2026-12-07 17:26"

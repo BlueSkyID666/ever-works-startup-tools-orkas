@@ -1,0 +1,9 @@
+name: "Obsidian"
+description: "Note-taking app that stores notes as local Markdown files."
+source_url: "https://obsidian.md/"
+category: "Operations & Productivity"
+tags:
+  - "freemium"
+icon_url: "https://icons.duckduckgo.com/ip3/obsidian.md.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://obsidian.md/>\n"
+updated_at: "2026-12-07 17:26"

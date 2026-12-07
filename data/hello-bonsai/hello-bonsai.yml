@@ -1,0 +1,9 @@
+name: "Hello Bonsai"
+description: "Contracts, invoicing and time tracking for freelancers."
+source_url: "https://www.hellobonsai.com/"
+category: "Banking & Finance"
+tags:
+  - "paid"
+icon_url: "https://icons.duckduckgo.com/ip3/www.hellobonsai.com.ico"
+markdown: "## Pricing\n\nFree Trial.\n\n## Links\n\n- Website: <https://www.hellobonsai.com/>\n"
+updated_at: "2026-12-07 17:26"

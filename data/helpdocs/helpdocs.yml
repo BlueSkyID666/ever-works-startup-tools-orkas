@@ -1,0 +1,9 @@
+name: "HelpDocs"
+description: "Knowledge base software for help centers."
+source_url: "https://www.helpdocs.io/"
+category: "Customer Support"
+tags:
+  - "paid"
+icon_url: "https://icons.duckduckgo.com/ip3/www.helpdocs.io.ico"
+markdown: "## Pricing\n\nFree Trial.\n\n## Links\n\n- Website: <https://www.helpdocs.io/>\n"
+updated_at: "2026-12-07 17:26"

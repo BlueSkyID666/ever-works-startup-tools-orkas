@@ -1,0 +1,9 @@
+name: "ClickUp"
+description: "Project management platform with tasks, docs and goals and a free plan."
+source_url: "https://clickup.com/"
+category: "Operations & Productivity"
+tags:
+  - "freemium"
+icon_url: "https://icons.duckduckgo.com/ip3/clickup.com.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://clickup.com/>\n"
+updated_at: "2026-12-07 17:26"

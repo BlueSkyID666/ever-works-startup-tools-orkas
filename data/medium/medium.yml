@@ -1,0 +1,9 @@
+name: "Medium"
+description: "Publishing platform where founders post launch stories and product write-ups."
+source_url: "https://medium.com/"
+category: "Launch Platforms"
+tags:
+  - "launch-platform"
+icon_url: "https://icons.duckduckgo.com/ip3/medium.com.ico"
+markdown: "## Links\n\n- Website: <https://medium.com/>\n"
+updated_at: "2026-12-07 17:26"

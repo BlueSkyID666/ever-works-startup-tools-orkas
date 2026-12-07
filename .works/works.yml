@@ -1,0 +1,39 @@
+company_name: "Awesome Startup Tools"
+content_table: true
+item_name: Item
+items_name: Items
+paging_mode: paging
+copyright_year: 2026
+name: "Awesome Startup Tools"
+initial_prompt: "A curated directory of tools and services for early-stage startups: validation, prototyping, launch platforms, growth, sales, fundraising software, legal, finance, hiring, operations and analytics. Categories: Idea Validation & Research, Building & Prototyping, Launch Platforms, Growth & Marketing, Sales & CRM, Fundraising Tools, Legal & Incorporation, Banking & Finance, Hiring & HR, Operations & Productivity, Analytics & Metrics, Customer Support. For every item capture the official website, a short factual description written fresh, the pricing model, and for open-source items the repository and license."
+providers:
+  ai: openrouter
+  search: tavily
+  pipeline: agent-pipeline
+  contentExtractor: local-content-extractor
+website_repo: "ever-works/awesome-startup-tools-website"
+company_website: "https://startup-tools.ever.works"
+settings:
+  categories_enabled: true
+  companies_enabled: true
+  tags_enabled: true
+  collections_enabled: true
+  surveys_enabled: true
+  import_enabled: false
+  export_enabled: false
+  import_max_rows: 500
+  homepage:
+    hero_enabled: true
+    hero_badge_text: "Startup Tools"
+    hero_title: "Tools for Startups From"
+    hero_title_gradient: "Idea to Scale"
+    hero_description: "A curated directory of tools and services for early-stage startups: validation, prototyping, launch platforms, growth, sales, fundraising software, legal, finance, hiring, operations and analytics."
+pagination:
+  type: standard
+  itemsPerPage: 12
+custom_menu:
+  header: []
+  footer: []
+version: 0.1.0
+activity_sync:
+  mode: pull

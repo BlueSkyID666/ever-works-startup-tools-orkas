@@ -1,0 +1,9 @@
+name: "Tailscale"
+description: "Mesh VPN built on WireGuard with a free personal plan."
+source_url: "https://tailscale.com/"
+category: "Operations & Productivity"
+tags:
+  - "freemium"
+icon_url: "https://icons.duckduckgo.com/ip3/tailscale.com.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://tailscale.com/>\n"
+updated_at: "2026-12-07 17:26"

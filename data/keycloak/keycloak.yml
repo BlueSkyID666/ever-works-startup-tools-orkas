@@ -1,0 +1,10 @@
+name: "Keycloak"
+description: "Open-source identity and access management server with single sign-on."
+source_url: "https://www.keycloak.org/"
+category: "Building & Prototyping"
+tags:
+  - "open-source"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/www.keycloak.org.ico"
+markdown: "## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://www.keycloak.org/>\n- Repository: <https://github.com/keycloak/keycloak>\n"
+updated_at: "2026-12-07 17:26"

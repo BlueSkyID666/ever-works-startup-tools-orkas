@@ -1,0 +1,9 @@
+name: "All Top Startups"
+description: "Startup news site that accepts startup submissions for coverage."
+source_url: "https://alltopstartups.com/"
+category: "Launch Platforms"
+tags:
+  - "launch-platform"
+icon_url: "https://icons.duckduckgo.com/ip3/alltopstartups.com.ico"
+markdown: "## Links\n\n- Website: <https://alltopstartups.com/>\n"
+updated_at: "2026-12-07 17:26"

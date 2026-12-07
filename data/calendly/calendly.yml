@@ -1,0 +1,9 @@
+name: "Calendly"
+description: "Scheduling tool that lets people book meetings from shared availability."
+source_url: "https://calendly.com/"
+category: "Sales & CRM"
+tags:
+  - "freemium"
+icon_url: "https://icons.duckduckgo.com/ip3/calendly.com.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://calendly.com/>\n"
+updated_at: "2026-12-07 17:26"

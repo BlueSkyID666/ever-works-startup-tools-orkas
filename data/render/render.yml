@@ -1,0 +1,9 @@
+name: "Render"
+description: "Cloud platform for hosting web services, databases and static sites with a free tier."
+source_url: "https://render.com/"
+category: "Building & Prototyping"
+tags:
+  - "freemium"
+icon_url: "https://icons.duckduckgo.com/ip3/render.com.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://render.com/>\n"
+updated_at: "2026-12-07 17:26"

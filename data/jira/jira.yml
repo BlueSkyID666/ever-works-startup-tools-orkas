@@ -1,0 +1,9 @@
+name: "Jira"
+description: "Issue and project tracking for software teams with a free plan for small groups."
+source_url: "https://www.atlassian.com/software/jira"
+category: "Operations & Productivity"
+tags:
+  - "freemium"
+icon_url: "https://icons.duckduckgo.com/ip3/www.atlassian.com.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://www.atlassian.com/software/jira>\n"
+updated_at: "2026-12-07 17:26"

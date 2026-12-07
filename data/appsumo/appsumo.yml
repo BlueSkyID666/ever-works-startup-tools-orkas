@@ -1,0 +1,9 @@
+name: "AppSumo"
+description: "Marketplace for software deals where founders can apply to list a product with a launch offer."
+source_url: "https://appsumo.com/"
+category: "Launch Platforms"
+tags:
+  - "launch-platform"
+icon_url: "https://icons.duckduckgo.com/ip3/appsumo.com.ico"
+markdown: "## Links\n\n- Website: <https://appsumo.com/>\n"
+updated_at: "2026-12-07 17:26"

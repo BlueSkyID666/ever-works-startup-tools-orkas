@@ -1,0 +1,9 @@
+name: "StartupBase"
+description: "Database of startups where founders submit their company to be listed."
+source_url: "https://startupbase.io/"
+category: "Launch Platforms"
+tags:
+  - "launch-platform"
+icon_url: "https://icons.duckduckgo.com/ip3/startupbase.io.ico"
+markdown: "## Links\n\n- Website: <https://startupbase.io/>\n"
+updated_at: "2026-12-07 17:26"

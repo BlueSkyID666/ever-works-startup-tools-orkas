@@ -1,0 +1,9 @@
+name: "Softr"
+description: "Builds client portals and internal tools on top of Airtable, Google Sheets and other data sources."
+source_url: "https://www.softr.io/"
+category: "Building & Prototyping"
+tags:
+  - "freemium"
+icon_url: "https://icons.duckduckgo.com/ip3/www.softr.io.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://www.softr.io/>\n"
+updated_at: "2026-12-07 17:26"

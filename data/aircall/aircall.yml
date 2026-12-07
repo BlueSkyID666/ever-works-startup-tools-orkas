@@ -1,0 +1,9 @@
+name: "Aircall"
+description: "Cloud phone system for sales and support teams."
+source_url: "https://aircall.io/"
+category: "Sales & CRM"
+tags:
+  - "paid"
+icon_url: "https://icons.duckduckgo.com/ip3/aircall.io.ico"
+markdown: "## Pricing\n\nFree Trial.\n\n## Links\n\n- Website: <https://aircall.io/>\n"
+updated_at: "2026-12-07 17:26"

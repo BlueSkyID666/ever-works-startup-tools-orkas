@@ -1,0 +1,9 @@
+name: "Plain"
+description: "Customer support tool built for technical products."
+source_url: "https://www.plain.com/"
+category: "Customer Support"
+tags:
+  - "freemium"
+icon_url: "https://icons.duckduckgo.com/ip3/www.plain.com.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://www.plain.com/>\n"
+updated_at: "2026-12-07 17:26"

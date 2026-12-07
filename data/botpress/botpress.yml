@@ -1,0 +1,11 @@
+name: "Botpress"
+description: "Platform for building AI chatbots and agents."
+source_url: "https://botpress.com/"
+category: "Customer Support"
+tags:
+  - "open-source"
+  - "freemium"
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/botpress.com.ico"
+markdown: "## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://botpress.com/>\n- Repository: <https://github.com/botpress/botpress>\n"
+updated_at: "2026-12-07 17:26"

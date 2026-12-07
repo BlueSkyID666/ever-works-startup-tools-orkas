@@ -1,0 +1,9 @@
+name: "Apollo"
+description: "Contact database and outreach platform with a free plan."
+source_url: "https://www.apollo.io/"
+category: "Sales & CRM"
+tags:
+  - "freemium"
+icon_url: "https://icons.duckduckgo.com/ip3/www.apollo.io.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://www.apollo.io/>\n"
+updated_at: "2026-12-07 17:26"

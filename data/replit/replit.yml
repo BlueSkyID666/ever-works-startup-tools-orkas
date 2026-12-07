@@ -1,0 +1,10 @@
+name: "Replit"
+description: "Browser-based development environment with hosting and an AI agent for building apps."
+source_url: "https://replit.com/"
+category: "Building & Prototyping"
+tags:
+  - "freemium"
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/replit.com.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://replit.com/>\n"
+updated_at: "2026-12-07 17:26"

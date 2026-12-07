@@ -1,0 +1,10 @@
+name: "SuperTokens"
+description: "Open-source authentication system that can be self-hosted or used as a managed service."
+source_url: "https://supertokens.com/"
+category: "Building & Prototyping"
+tags:
+  - "open-source"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/supertokens.com.ico"
+markdown: "## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://supertokens.com/>\n- Repository: <https://github.com/supertokens/supertokens-core>\n"
+updated_at: "2026-12-07 17:26"

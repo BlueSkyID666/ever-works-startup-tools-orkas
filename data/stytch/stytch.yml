@@ -1,0 +1,9 @@
+name: "Stytch"
+description: "Authentication API with passwordless login, passkeys and multi-factor options."
+source_url: "https://stytch.com/"
+category: "Building & Prototyping"
+tags:
+  - "freemium"
+icon_url: "https://icons.duckduckgo.com/ip3/stytch.com.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://stytch.com/>\n"
+updated_at: "2026-12-07 17:26"

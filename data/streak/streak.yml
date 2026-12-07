@@ -1,0 +1,9 @@
+name: "Streak"
+description: "CRM that runs inside Gmail."
+source_url: "https://www.streak.com/"
+category: "Sales & CRM"
+tags:
+  - "freemium"
+icon_url: "https://icons.duckduckgo.com/ip3/www.streak.com.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://www.streak.com/>\n"
+updated_at: "2026-12-07 17:26"

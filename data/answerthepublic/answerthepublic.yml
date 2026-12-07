@@ -1,0 +1,9 @@
+name: "AnswerThePublic"
+description: "Turns a keyword into the questions and phrases people type into search engines, useful for demand research."
+source_url: "https://answerthepublic.com/"
+category: "Idea Validation & Research"
+tags:
+  - "freemium"
+icon_url: "https://icons.duckduckgo.com/ip3/answerthepublic.com.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://answerthepublic.com/>\n"
+updated_at: "2026-12-07 17:26"
